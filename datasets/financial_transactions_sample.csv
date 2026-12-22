@@ -1,0 +1,29 @@
+transaction_id,transaction_date,transaction_type,category,department,description,amount,payment_status
+T001,2026-01-03,Revenue,Product Sales,Sales,Enterprise license,12500,Completed
+T002,2026-01-05,Expense,Salaries,People,January payroll,6200,Completed
+T003,2026-01-08,Expense,Marketing,Marketing,Search campaign,1450,Completed
+T004,2026-01-12,Revenue,Services,Consulting,Analytics consulting,8400,Completed
+T005,2026-01-15,Expense,Software,Technology,Cloud subscriptions,780,Completed
+T006,2026-01-20,Expense,Travel,Sales,Client visit,420,Completed
+T007,2026-02-02,Revenue,Product Sales,Sales,Annual renewal,15800,Completed
+T008,2026-02-04,Expense,Salaries,People,February payroll,6200,Completed
+T009,2026-02-07,Expense,Marketing,Marketing,Webinar promotion,980,Completed
+T010,2026-02-11,Revenue,Services,Consulting,Dashboard implementation,6900,Completed
+T011,2026-02-15,Expense,Software,Technology,Data platform tools,920,Completed
+T012,2026-02-19,Expense,Travel,Consulting,Project travel,310,Completed
+T013,2026-03-03,Revenue,Product Sales,Sales,New customer license,18200,Completed
+T014,2026-03-05,Expense,Salaries,People,March payroll,6400,Completed
+T015,2026-03-09,Expense,Marketing,Marketing,Industry event,1750,Completed
+T016,2026-03-13,Revenue,Services,Consulting,Data strategy project,9200,Completed
+T017,2026-03-17,Expense,Software,Technology,Cloud usage,1100,Completed
+T018,2026-03-22,Expense,Travel,Sales,Partner meeting,560,Completed
+T019,2026-04-02,Revenue,Product Sales,Sales,Quarterly renewal,16400,Completed
+T020,2026-04-06,Expense,Salaries,People,April payroll,6400,Completed
+T021,2026-04-10,Expense,Marketing,Marketing,Content campaign,1250,Completed
+T022,2026-04-14,Revenue,Services,Consulting,BI training engagement,7600,Completed
+T023,2026-04-18,Expense,Software,Technology,Analytics licenses,860,Completed
+T024,2026-04-22,Expense,Travel,Consulting,Client workshop travel,390,Completed
+T025,2026-04-25,Revenue,Services,Consulting,Pending invoice,5000,Pending
+T026,2026-04-27,Expense,Equipment,Technology,Laptop purchase,2100,Completed
+T027,2026-04-28,Revenue,Product Sales,Sales,Cancelled order,3200,Cancelled
+T028,2026-04-29,Expense,Marketing,Marketing,Unpaid media invoice,700,Pending
