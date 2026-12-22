@@ -23,7 +23,7 @@ Use `datasets/sales_sample.csv` from the repository root. The dataset is intenti
 ```python
 import pandas as pd
 
-df = pd.read_csv("../../datasets/sales_sample.csv", parse_dates=["order_date"])
+df = pd.read_csv("../../../datasets/sales_sample.csv", parse_dates=["order_date"])
 print(df.shape)
 print(df.info())
 print(df.isna().sum())
