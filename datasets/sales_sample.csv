@@ -1,0 +1,11 @@
+order_id,order_date,customer_id,region,category,quantity,unit_price
+1001,2026-01-03,C001,North,Technology,2,450
+1002,2026-01-04,C002,South,Furniture,1,220
+1003,2026-01-05,C001,North,Office Supplies,5,12
+1004,2026-01-07,C003,West,Technology,1,800
+1005,2026-01-08,C004,East,Furniture,3,150
+1006,2026-01-10,C002,South,Technology,1,450
+1007,2026-01-12,C005,West,Office Supplies,10,8
+1008,2026-01-15,C003,West,Furniture,2,220
+1009,2026-01-18,C006,East,Technology,1,1200
+1010,2026-01-20,C004,East,Office Supplies,4,15
