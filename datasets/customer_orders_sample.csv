@@ -1,0 +1,17 @@
+order_id,order_date,customer_id,region,channel,product,quantity,unit_price
+2001,2026-01-03,C101,North,Online,Keyboard,2,45
+2002,2026-01-05,C102,South,Store,Monitor,1,220
+2003,2026-01-12,C101,North,Online,Mouse,3,20
+2004,2026-01-18,C103,West,Online,Monitor,2,210
+2005,2026-02-02,C104,East,Store,Keyboard,1,50
+2006,2026-02-08,C102,South,Online,Mouse,2,18
+2007,2026-02-14,C105,West,Partner,Desk,1,180
+2008,2026-02-20,C103,West,Online,Keyboard,2,48
+2009,2026-03-01,C101,North,Store,Monitor,1,230
+2010,2026-03-04,C106,East,Online,Mouse,5,19
+2011,2026-03-11,C104,East,Store,Desk,1,175
+2012,2026-03-19,C102,South,Online,Keyboard,3,46
+2013,2026-03-25,C107,North,Partner,Monitor,1,215
+2014,2026-04-02,C105,West,Online,Mouse,4,20
+2015,2026-04-10,C108,South,Store,Desk,2,170
+2016,2026-04-18,C103,West,Online,Monitor,1,225
